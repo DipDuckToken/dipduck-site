@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prize draws — Dip Duck</title>
+  <meta name="description" content="Dip Duck contest draws: verifiable on Robinhood Chain. Anyone can check the winners.">
+  <meta property="og:title" content="Prize draws — Dip Duck">
+  <meta property="og:description" content="Verifiable draws: winners come from a future Robinhood Chain block. Nobody can pick them, not even us.">
+  <meta property="og:url" content="https://dipduck.xyz/tirage.html">
+  <meta property="og:image" content="https://dipduck.xyz/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@DipDuckToken">
+  <link rel="canonical" href="https://dipduck.xyz/tirage.html">
+  <meta name="theme-color" content="#0B1524">
+  <link rel="icon" href="favicon-48.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261111a">
+  <link rel="stylesheet" href="tirage.css?v=20261129a">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./"><img src="logo.png" alt="" width="34" height="34"> <span>Dip Duck</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="./" data-t="back"></a>
+    </nav>
+    <div class="nav-right">
+      <div class="langs">
+        <button type="button" class="lang-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Language"><span class="lang-current">EN</span><svg class="lang-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="lang-menu" role="menu" hidden>
+          <button type="button" role="menuitem" data-lang="en" data-short="EN">English</button>
+          <button type="button" role="menuitem" data-lang="fr" data-short="FR">Français</button>
+          <button type="button" role="menuitem" data-lang="es" data-short="ES">Español</button>
+          <button type="button" role="menuitem" data-lang="zh" data-short="中文">中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Le contenu est construit par tirage.js à partir de tirages/*.json. -->
+    <section class="section" id="draw-root" aria-live="polite">
+      <p class="kicker" data-t="kicker"></p>
+      <p class="section-lead" data-t="loading"></p>
+    </section>
+
+    <section class="section dr-how">
+      <h2 data-t="howTitle"></h2>
+      <ol class="dr-how-list">
+        <li data-t="how1"></li>
+        <li data-t="how2"></li>
+        <li data-t="how3"></li>
+        <li data-t="how4"></li>
+        <li data-t="how5"></li>
+      </ol>
+    </section>
+
+    <section class="disclaimer">
+      <h2 data-i18n="disclaimerTitle"></h2>
+      <p data-t="drawNote"></p>
+      <p data-i18n="disclaimer"></p>
+    </section>
+  </main>
+
+  <footer>
+    <img src="logo.png" alt="" width="28" height="28">
+    <p>© Dip Duck · <span data-i18n="footer"></span></p>
+  </footer>
+
+  <script src="i18n.js?v=20261114a"></script>
+  <script src="tirage.js?v=20261129a"></script>
+  <script src="lang-menu.js?v=20261103a"></script>
+</body>
+</html>
