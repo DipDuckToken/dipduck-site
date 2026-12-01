@@ -552,3 +552,13 @@ h4.mini { font-family: var(--font-head); font-size: 1.15rem; margin: 28px 0 10px
 .draw-callout:hover { border-color: var(--yellow); background: rgba(255, 210, 63, .18); }
 footer a.foot-link { color: var(--muted); }
 footer a.foot-link:hover { color: var(--yellow); }
+
+/* Bannière de tirage en haut de l'accueil (draw-banner.js). */
+.draw-banner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; max-width: var(--max); margin: 6px auto 0; padding: 14px 22px; background: linear-gradient(90deg, rgba(255, 210, 63, .22), rgba(255, 138, 61, .16)); border: 2px solid var(--yellow); border-radius: 18px; color: var(--text); text-decoration: none; box-shadow: 0 8px 30px rgba(255, 210, 63, .18); transition: transform .2s, box-shadow .2s; }
+.draw-banner:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(255, 210, 63, .3); }
+.db-icon { font-size: 1.5rem; }
+.db-title { font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; }
+.db-state { color: var(--yellow); font-weight: 800; font-variant-numeric: tabular-nums; }
+.db-cta { margin-left: auto; padding: 6px 14px; border-radius: 999px; background: var(--yellow); color: var(--bg); font-weight: 800; white-space: nowrap; }
+@media (max-width: 1180px) { .draw-banner { margin-left: 14px; margin-right: 14px; } }
+@media (max-width: 640px) { .db-cta { margin-left: 0; } }
