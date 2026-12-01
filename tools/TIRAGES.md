@@ -39,3 +39,15 @@ Le script refait le calcul avec la même règle et doit donner les mêmes gagnan
 2. Bloc de départ B = premier bloc de Robinhood Chain dont l'horodatage est ≥ `drawAt`.
 3. Gagnant i = bloc B + i ; numéro = empreinte (nombre) modulo nombre de participants restants ;
    on retire le gagnant et on passe au bloc suivant.
+
+## Page Concours (concours.html)
+
+La page https://dipduck.xyz/concours.html lit les mêmes fichiers. Champs de présentation en plus :
+- `theme` (4 langues), `opens` et `closes` (UTC) : affichés dans la fiche du concours ;
+- `results` : à remplir **après le tirage et le paiement** :
+  `[{ "handle": "pseudo", "tx": "0x…hash de la transaction de paiement" }]`
+  → affiche les gagnants avec un lien « payé ✓ » vers Blockscout.
+
+Un concours est « en cours » tant qu'il est ouvert, en attente du tirage, ou tiré depuis moins de 7 jours ;
+ensuite il passe dans l'historique. L'accueil affiche aussi une bannière automatique (draw-banner.js)
+de 21 jours avant à 7 jours après chaque tirage.
