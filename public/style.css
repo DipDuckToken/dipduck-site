@@ -546,3 +546,9 @@ h4.mini { font-family: var(--font-head); font-size: 1.15rem; margin: 28px 0 10px
 .adv-gallery img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
 .adv-gallery figcaption { padding: 10px 14px; color: var(--muted); font-size: .92rem; font-weight: 700; }
 @media (max-width: 760px) { .adv-gallery { grid-template-columns: 1fr; } }
+
+/* Lien vers les tirages vérifiables (section Mèmes de l'accueil + pied de page). */
+.draw-callout { display: flex; align-items: center; gap: 10px; margin: 0 0 24px; padding: 12px 18px; max-width: 760px; background: rgba(255, 210, 63, .1); border: 1px solid rgba(255, 210, 63, .45); border-radius: 14px; color: var(--text); text-decoration: none; font-weight: 700; transition: border-color .2s, background .2s; }
+.draw-callout:hover { border-color: var(--yellow); background: rgba(255, 210, 63, .18); }
+footer a.foot-link { color: var(--muted); }
+footer a.foot-link:hover { color: var(--yellow); }
