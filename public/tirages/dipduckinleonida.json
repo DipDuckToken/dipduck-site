@@ -15,7 +15,7 @@
   "contestPost": "https://x.com/DipDuckToken/status/2125016555964760084",
   "winners": 3,
   "drawAt": "2026-12-02T00:00:00Z",
-  "participantsFinal": false,
+  "participantsFinal": true,
   "participants": [
     { "handle": "blizzstor", "entry": "https://x.com/blizzstor/status/2126791916113010730" },
     { "handle": "brendajiggy", "entry": "https://x.com/brendajiggy/status/2125893009858322941" },
