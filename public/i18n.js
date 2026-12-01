@@ -2172,3 +2172,9 @@ Object.assign(I18N.en, { drawsLink: "Contest draws", drawsCallout: "Contest winn
 Object.assign(I18N.fr, { drawsLink: "Tirages des concours", drawsCallout: "Les gagnants des concours sont tirés d'un futur bloc de Robinhood Chain : vérifiable par tout le monde. Voir les tirages →" });
 Object.assign(I18N.es, { drawsLink: "Sorteos de concursos", drawsCallout: "Los ganadores se sortean con un bloque futuro de Robinhood Chain: cualquiera puede verificarlo. Ver los sorteos →" });
 Object.assign(I18N.zh, { drawsLink: "比赛抽奖", drawsCallout: "比赛获奖者由未来的 Robinhood Chain 区块抽出，任何人都可以验证。查看抽奖 →" });
+
+// Page Concours (concours.html) : lien du menu, du pied de page et de l'encadré de la section Mèmes.
+Object.assign(I18N.en, { navContests: "Contests", contestsLink: "Contests", contestsCallout: "Meme contests: current contest, rules, past winners and verifiable draws →" });
+Object.assign(I18N.fr, { navContests: "Concours", contestsLink: "Concours", contestsCallout: "Concours de mèmes : concours en cours, règles, gagnants passés et tirages vérifiables →" });
+Object.assign(I18N.es, { navContests: "Concursos", contestsLink: "Concursos", contestsCallout: "Concursos de memes: concurso actual, reglas, ganadores anteriores y sorteos verificables →" });
+Object.assign(I18N.zh, { navContests: "比赛", contestsLink: "比赛", contestsCallout: "迷因比赛：当前比赛、规则、往期获奖者和可验证抽奖 →" });

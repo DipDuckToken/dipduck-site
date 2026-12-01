@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contests — Dip Duck</title>
+  <meta name="description" content="Dip Duck meme contests: current contest, rules, past contests, winners and verifiable draws.">
+  <meta property="og:title" content="Contests — Dip Duck">
+  <meta property="og:description" content="Hide the duck, post your art, and winners are drawn from a future Robinhood Chain block. All contests in one place.">
+  <meta property="og:url" content="https://dipduck.xyz/concours.html">
+  <meta property="og:image" content="https://dipduck.xyz/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@DipDuckToken">
+  <link rel="canonical" href="https://dipduck.xyz/concours.html">
+  <meta name="theme-color" content="#0B1524">
+  <link rel="icon" href="favicon-48.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261201c">
+  <link rel="stylesheet" href="tirage.css?v=20261201a">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./"><img src="logo.png" alt="" width="34" height="34"> <span>Dip Duck</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="./" data-t="back"></a>
+      <a href="tirage.html" data-t="navDraws"></a>
+    </nav>
+    <div class="nav-right">
+      <div class="langs">
+        <button type="button" class="lang-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Language"><span class="lang-current">EN</span><svg class="lang-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="lang-menu" role="menu" hidden>
+          <button type="button" role="menuitem" data-lang="en" data-short="EN">English</button>
+          <button type="button" role="menuitem" data-lang="fr" data-short="FR">Français</button>
+          <button type="button" role="menuitem" data-lang="es" data-short="ES">Español</button>
+          <button type="button" role="menuitem" data-lang="zh" data-short="中文">中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="section">
+      <p class="kicker" data-t="kicker"></p>
+      <h2 data-t="title"></h2>
+      <p class="section-lead" data-t="lead"></p>
+
+      <ol class="ct-steps">
+        <li><span class="ct-step-n">1</span><strong data-t="step1Title"></strong><p data-t="step1"></p></li>
+        <li><span class="ct-step-n">2</span><strong data-t="step2Title"></strong><p data-t="step2"></p></li>
+        <li><span class="ct-step-n">3</span><strong data-t="step3Title"></strong><p data-t="step3"></p></li>
+      </ol>
+    </section>
+
+    <section class="section" id="ct-current-wrap">
+      <h2 class="ct-h" data-t="currentTitle"></h2>
+      <div id="ct-current"><p class="section-lead" data-t="loading"></p></div>
+    </section>
+
+    <section class="section" id="ct-past-wrap">
+      <h2 class="ct-h" data-t="pastTitle"></h2>
+      <div id="ct-past"></div>
+    </section>
+
+    <section class="disclaimer">
+      <h2 data-i18n="disclaimerTitle"></h2>
+      <p data-t="note"></p>
+      <p data-i18n="disclaimer"></p>
+    </section>
+  </main>
+
+  <footer>
+    <img src="logo.png" alt="" width="28" height="28">
+    <p>© Dip Duck · <span data-i18n="footer"></span> · <a class="foot-link" href="concours.html" data-i18n="contestsLink"></a> · <a class="foot-link" href="tirage.html" data-i18n="drawsLink"></a></p>
+  </footer>
+
+  <script src="i18n.js?v=20261201b"></script>
+  <script src="concours.js?v=20261201a"></script>
+  <script src="lang-menu.js?v=20261103a"></script>
+</body>
+</html>

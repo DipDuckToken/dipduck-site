@@ -12,17 +12,47 @@
     "es": "1.000.000 $DIPDUCK por ganador, enviados desde el Safe de la comunidad",
     "zh": "每位获奖者 1,000,000 $DIPDUCK，由社区 Safe 发放"
   },
+  "theme": {
+    "en": "Hide Dip Duck somewhere in Leonida's swamps. Your own art only (drawing, painting, pixel art, AI art you made…), no game screenshots or reposted clips.",
+    "fr": "Cacher Dip Duck quelque part dans les marais de Leonida. Ta propre création uniquement (dessin, peinture, pixel art, image IA que tu as faite…), pas de captures de jeu ni de vidéos reprises.",
+    "es": "Esconder a Dip Duck en algún lugar de los pantanos de Leonida. Solo creaciones propias (dibujo, pintura, pixel art, imagen IA hecha por ti…), sin capturas de juegos ni clips reutilizados.",
+    "zh": "把 Dip Duck 藏在 Leonida 沼泽的某处。只接受你自己的作品（手绘、绘画、像素画、你自己生成的 AI 图等），不接受游戏截图或转载视频。"
+  },
+  "opens": "2026-11-24T00:00:00Z",
+  "closes": "2026-12-01T04:59:00Z",
   "contestPost": "https://x.com/DipDuckToken/status/2125016555964760084",
   "winners": 3,
   "drawAt": "2026-12-02T00:00:00Z",
   "participantsFinal": true,
   "participants": [
-    { "handle": "blizzstor", "entry": "https://x.com/blizzstor/status/2126791916113010730" },
-    { "handle": "brendajiggy", "entry": "https://x.com/brendajiggy/status/2125893009858322941" },
-    { "handle": "brokeeboii_max", "entry": "https://x.com/brokeeboii_max/status/2126775506825576468" },
-    { "handle": "Emermuo", "entry": "https://x.com/Emermuo/status/2127158859416649741" },
-    { "handle": "kairos98htl", "entry": "https://x.com/kairos98htl/status/2125959736583712983" },
-    { "handle": "Lunagersia", "entry": "https://x.com/Lunagersia/status/2127058957625938143" },
-    { "handle": "wondax35", "entry": "https://x.com/wondax35/status/2126215928828342391" }
-  ]
+    {
+      "handle": "blizzstor",
+      "entry": "https://x.com/blizzstor/status/2126791916113010730"
+    },
+    {
+      "handle": "brendajiggy",
+      "entry": "https://x.com/brendajiggy/status/2125893009858322941"
+    },
+    {
+      "handle": "brokeeboii_max",
+      "entry": "https://x.com/brokeeboii_max/status/2126775506825576468"
+    },
+    {
+      "handle": "Emermuo",
+      "entry": "https://x.com/Emermuo/status/2127158859416649741"
+    },
+    {
+      "handle": "kairos98htl",
+      "entry": "https://x.com/kairos98htl/status/2125959736583712983"
+    },
+    {
+      "handle": "Lunagersia",
+      "entry": "https://x.com/Lunagersia/status/2127058957625938143"
+    },
+    {
+      "handle": "wondax35",
+      "entry": "https://x.com/wondax35/status/2126215928828342391"
+    }
+  ],
+  "results": []
 }
