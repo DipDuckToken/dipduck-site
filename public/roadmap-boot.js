@@ -5,6 +5,8 @@ const LANGS = Object.keys(I18N);
 // Ne cocher que ce qui est vérifiable publiquement (chaîne, site).
 const DONE = {
   rmPhase1Items: [0, 1, 2, 3], // lancement équitable (11 nov. 19 h), liquidité verrouillée, anti-bot 24 h, jeu et mèmes
+  rmPhase2Items: [0, 5, 6], // concours payés depuis le Safe (#DipDuckInLeonida, tx 0xd4e77cd5…), tirages vérifiables, robot Telegram
+  rmPhase3Items: [5], // jeu d'aventure (coop) + grand jeu isométrique en bêta (dipduck.xyz/jeu/)
 };
 const DONE_LABEL = { en: "Done", fr: "Fait", es: "Hecho", zh: "已完成" };
 
