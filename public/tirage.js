@@ -36,6 +36,8 @@ const T = {
     drawnBadge: "Drawn",
     waiting: "Waiting for the draw block…",
     start: "Start the draw",
+    rewatch: "Watch the draw again",
+    drawnSummary: "Draw done. Winners: {w}",
     skip: "Show the results now",
     replay: "Replay",
     round: "Winner {i} of {k}",
@@ -77,6 +79,8 @@ const T = {
     drawnBadge: "Tiré",
     waiting: "En attente du bloc du tirage…",
     start: "Lancer le tirage",
+    rewatch: "Revoir le tirage",
+    drawnSummary: "Tirage effectué. Gagnants : {w}",
     skip: "Voir les résultats tout de suite",
     replay: "Rejouer",
     round: "Gagnant {i} sur {k}",
@@ -118,6 +122,8 @@ const T = {
     drawnBadge: "Sorteado",
     waiting: "Esperando el bloque del sorteo…",
     start: "Iniciar el sorteo",
+    rewatch: "Volver a ver el sorteo",
+    drawnSummary: "Sorteo realizado. Ganadores: {w}",
     skip: "Ver los resultados ya",
     replay: "Repetir",
     round: "Ganador {i} de {k}",
@@ -159,6 +165,8 @@ const T = {
     drawnBadge: "已抽奖",
     waiting: "等待抽奖区块…",
     start: "开始抽奖",
+    rewatch: "重看抽奖",
+    drawnSummary: "抽奖已完成。获奖者：{w}",
     skip: "直接查看结果",
     replay: "重播",
     round: "第 {i} 位获奖者（共 {k} 位）",
@@ -356,12 +364,16 @@ async function renderDraw(d) {
   const status = el("p", "dr-status");
   stage.append(status);
   // Avant l'heure : compte à rebours.
+  let sawCountdown = false;
   while (Date.now() / 1000 < drawTs) {
+    sawCountdown = true;
     if (current.draw !== d) return;
     const left = drawTs * 1000 - Date.now();
     status.textContent = left > 0 ? t("countdown", { t: fmtLeft(left) }) : t("soon");
     await sleep(1000);
   }
+  // Page ouverte après l'heure : le tirage a déjà eu lieu, on propose de le revoir.
+  const alreadyDrawn = !sawCountdown;
   // Après l'heure : on attend le bloc, puis on calcule.
   status.textContent = t("waiting");
   let b0 = null;
@@ -377,8 +389,11 @@ async function renderDraw(d) {
   if (current.draw !== d) return;
   current.steps = steps; current.b0 = b0;
   status.textContent = d.winners >= sorted.length ? t("tooFew") : "";
+  if (alreadyDrawn) {
+    status.textContent = t("drawnSummary", { w: steps.map((s) => "@" + s.winner.handle).join(", ") });
+  }
   const actions = el("div", "dr-actions");
-  const go = el("button", "btn primary", t("start"));
+  const go = el("button", "btn primary", t(alreadyDrawn ? "rewatch" : "start"));
   const skip = el("button", "btn ghost", t("skip"));
   go.type = skip.type = "button";
   actions.append(go, skip);
@@ -420,7 +435,7 @@ async function playSteps(results, steps, animate, actions) {
     if (animate) await sleep(900);
   }
   results.append(el("p", "dr-done", t("done")));
-  const replay = el("button", "btn ghost small", t("replay"));
+  const replay = el("button", "btn ghost small", t("rewatch"));
   replay.type = "button";
   replay.addEventListener("click", () => playSteps(results, steps, true, actions));
   results.append(replay);
