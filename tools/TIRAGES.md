@@ -48,6 +48,6 @@ La page https://dipduck.xyz/concours.html lit les mêmes fichiers. Champs de pr�
   `[{ "handle": "pseudo", "tx": "0x…hash de la transaction de paiement" }]`
   → affiche les gagnants avec un lien « payé ✓ » vers Blockscout.
 
-Un concours est « en cours » tant qu'il est ouvert, en attente du tirage, ou tiré depuis moins de 7 jours ;
+Un concours est « en cours » tant qu'il est ouvert, en attente du tirage, il passe automatiquement dans « terminés » dès l'heure du tirage ;
 ensuite il passe dans l'historique. L'accueil affiche aussi une bannière automatique (draw-banner.js)
 de 21 jours avant à 7 jours après chaque tirage.

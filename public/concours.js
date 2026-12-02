@@ -14,7 +14,7 @@ const T = {
     step1Title: "Create and post", step1: "Make your own art on the contest theme and post it on X with the hashtag, tagging @DipDuckToken.",
     step2Title: "Final list published", step2: "When the contest closes, the list of valid entries is published on this site before the draw.",
     step3Title: "Verifiable draw", step3: "Winners come from a future Robinhood Chain block, then prizes are sent publicly from the community Safe.",
-    currentTitle: "Current contest", pastTitle: "Past contests",
+    currentTitle: "Current contest", pastTitle: "Finished contests",
     noCurrent: "No contest right now. Follow @DipDuckToken on X so you don't miss the next one.",
     noPast: "No past contests yet.",
     open: "Open", closedDraw: "Closed · draw coming", drawn: "Drawn",
@@ -31,7 +31,7 @@ const T = {
     step1Title: "Créer et publier", step1: "Fais ta propre création sur le thème du concours et publie-la sur X avec le hashtag, en identifiant @DipDuckToken.",
     step2Title: "Liste finale publiée", step2: "À la fermeture du concours, la liste des participations valides est publiée sur ce site, avant le tirage.",
     step3Title: "Tirage vérifiable", step3: "Les gagnants sont tirés d'un futur bloc de Robinhood Chain, puis les prix sont envoyés publiquement depuis le Safe de la communauté.",
-    currentTitle: "Concours en cours", pastTitle: "Concours passés",
+    currentTitle: "Concours en cours", pastTitle: "Concours terminés",
     noCurrent: "Aucun concours pour le moment. Suis @DipDuckToken sur X pour ne pas rater le prochain.",
     noPast: "Pas encore de concours passé.",
     open: "Ouvert", closedDraw: "Fermé · tirage à venir", drawn: "Tiré",
@@ -48,7 +48,7 @@ const T = {
     step1Title: "Crea y publica", step1: "Haz tu propia creación sobre el tema y publícala en X con el hashtag, mencionando a @DipDuckToken.",
     step2Title: "Lista final publicada", step2: "Al cerrar el concurso, la lista de participaciones válidas se publica en este sitio antes del sorteo.",
     step3Title: "Sorteo verificable", step3: "Los ganadores salen de un bloque futuro de Robinhood Chain y los premios se envían públicamente desde el Safe de la comunidad.",
-    currentTitle: "Concurso actual", pastTitle: "Concursos anteriores",
+    currentTitle: "Concurso actual", pastTitle: "Concursos terminados",
     noCurrent: "No hay concurso ahora. Sigue a @DipDuckToken en X para no perderte el próximo.",
     noPast: "Aún no hay concursos anteriores.",
     open: "Abierto", closedDraw: "Cerrado · sorteo próximo", drawn: "Sorteado",
@@ -65,7 +65,7 @@ const T = {
     step1Title: "创作并发布", step1: "按比赛主题创作你自己的作品，在 X 上带话题标签发布，并 @DipDuckToken。",
     step2Title: "公布最终名单", step2: "比赛结束后，有效作品名单会在抽奖前公布在本网站上。",
     step3Title: "可验证抽奖", step3: "获奖者由未来的 Robinhood Chain 区块抽出，奖品从社区 Safe 公开发放。",
-    currentTitle: "当前比赛", pastTitle: "往期比赛",
+    currentTitle: "当前比赛", pastTitle: "已结束的比赛",
     noCurrent: "目前没有比赛。在 X 上关注 @DipDuckToken，别错过下一场。",
     noPast: "还没有往期比赛。",
     open: "进行中", closedDraw: "已截止 · 即将抽奖", drawn: "已抽奖",
@@ -159,9 +159,10 @@ async function load() {
       const d = await (await fetch(`tirages/${encodeURIComponent(id)}.json`, { cache: "no-cache" })).json();
       if (d && Array.isArray(d.participants) && !Number.isNaN(Date.parse(d.drawAt))) all.push(d);
     }
-    const now = Date.now(), WEEK = 7 * 86400e3;
-    // « En cours » = ouvert, ou fermé et pas encore tiré, ou tiré depuis moins de 7 jours.
-    const isCurrent = (d) => status(d, now) !== "drawn" || now - Date.parse(d.drawAt) < WEEK;
+    const now = Date.now();
+    // « En cours » = ouvert, ou fermé et pas encore tiré. Dès l'heure du tirage, il passe
+    // automatiquement dans « terminés » (les gagnants et « payé ✓ » s'y affichent).
+    const isCurrent = (d) => status(d, now) !== "drawn";
     const current = all.filter(isCurrent).sort((a, b) => Date.parse(a.drawAt) - Date.parse(b.drawAt));
     const older = all.filter((d) => !isCurrent(d)).sort((a, b) => Date.parse(b.drawAt) - Date.parse(a.drawAt));
     cur.replaceChildren(...(current.length ? current.map((d) => card(d, true)) : [el("p", "section-lead", t("noCurrent"))]));
