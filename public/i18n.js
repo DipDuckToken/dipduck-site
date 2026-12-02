@@ -794,7 +794,7 @@ Object.assign(I18N.zh, {
 // NFT Dip Duck Cards : mint, révélation, vote et trésorerie.
 Object.assign(I18N.en, {
   nftTitle: "Real collectible cards, on-chain.",
-  nftLead: "Each Dip Duck Card is a real NFT on Robinhood Chain: your choices plus on-chain chance decide its traits. Collectibles only — no price, no yield, nothing to expect.",
+  nftLead: "One of several planned NFT collections, released in no set order and with no date. Each Dip Duck Card is a real NFT on Robinhood Chain: your choices plus on-chain chance decide its traits. Collectibles only — no price, no yield, nothing to expect.",
   nftCdTitle: "Mint opens in",
   nftSupply: "Supply",
   nftPrice: "Price",
@@ -839,7 +839,7 @@ Object.assign(I18N.en, {
 });
 Object.assign(I18N.fr, {
   nftTitle: "De vraies cartes de collection, sur la chaîne.",
-  nftLead: "Chaque Dip Duck Card est un vrai NFT sur Robinhood Chain : tes choix et le hasard de la chaîne décident de ses attributs. Objet de collection uniquement : aucun prix, aucun rendement, rien à attendre.",
+  nftLead: "L'une des collections NFT prévues, qui sortiront sans ordre ni date fixés. Chaque Dip Duck Card est un vrai NFT sur Robinhood Chain : tes choix et le hasard de la chaîne décident de ses attributs. Objet de collection uniquement : aucun prix, aucun rendement, rien à attendre.",
   nftCdTitle: "Ouverture du mint dans",
   nftSupply: "Offre",
   nftPrice: "Prix",
@@ -884,7 +884,7 @@ Object.assign(I18N.fr, {
 });
 Object.assign(I18N.es, {
   nftTitle: "Cartas coleccionables reales, en la cadena.",
-  nftLead: "Cada Dip Duck Card es un NFT real en Robinhood Chain: tus elecciones y el azar de la cadena deciden sus atributos. Solo coleccionable: sin precio, sin rendimiento, nada que esperar.",
+  nftLead: "Una de las colecciones NFT previstas, que saldrán sin orden ni fecha fijos. Cada Dip Duck Card es un NFT real en Robinhood Chain: tus elecciones y el azar de la cadena deciden sus atributos. Solo coleccionable: sin precio, sin rendimiento, nada que esperar.",
   nftCdTitle: "El mint abre en",
   nftSupply: "Suministro",
   nftPrice: "Precio",
@@ -929,7 +929,7 @@ Object.assign(I18N.es, {
 });
 Object.assign(I18N.zh, {
   nftTitle: "真正的链上收藏卡。",
-  nftLead: "每张 Dip Duck Card 都是 Robinhood Chain 上真正的 NFT：你的选择加上链上随机数决定它的属性。仅供收藏：没有价格支撑，没有收益，不应有任何期待。",
+  nftLead: "计划中的多个 NFT 系列之一，推出顺序和日期均不固定。每张 Dip Duck Card 都是 Robinhood Chain 上真正的 NFT：你的选择加上链上随机数决定它的属性。仅供收藏：没有价格支撑，没有收益，不应有任何期待。",
   nftCdTitle: "距离开放铸造",
   nftSupply: "总量",
   nftPrice: "价格",
@@ -2051,7 +2051,7 @@ Object.assign(I18N.en, {
   rm1Title: "Launch", rm1Text: "Fair launch, liquidity locked forever, 24h anti-bot, game and meme maker live.",
   rm2Title: "Community", rm2Text: "Monthly meme contests, Telegram stickers and the Duck Alert on every crash.",
   rm3Title: "Play & transparency", rm3Text: "Catch the Dip inside Telegram with ranked seasons, and a public monthly report of the Safes.",
-  rm4Title: "A bigger pond", rm4Text: "Dip Duck Cards with charity votes, more languages and groups, duck merch.",
+  rm4Title: "A bigger pond", rm4Text: "Several NFT collections (Dip Duck Genesis, Dip Duck Cards with charity votes) in no set order, more languages and groups, duck merch.",
   rmMore: "See the full plan",
   rmPageTitle: "The pond plan — Dip Duck",
   rmBack: "Back to Dip Duck",
@@ -2070,7 +2070,7 @@ Object.assign(I18N.fr, {
   rm1Title: "Lancement", rm1Text: "Lancement équitable, liquidité verrouillée à vie, anti-bot 24 h, jeu et générateur de mèmes en ligne.",
   rm2Title: "Communauté", rm2Text: "Concours de mèmes mensuels, stickers Telegram et l'alerte du canard à chaque krach.",
   rm3Title: "Jeu et transparence", rm3Text: "« Attrape la baisse » dans Telegram avec des saisons classées, et un rapport mensuel public des Safes.",
-  rm4Title: "Un étang plus grand", rm4Text: "Les Dip Duck Cards avec vote pour des fondations, plus de langues et de groupes, des produits canard.",
+  rm4Title: "Un étang plus grand", rm4Text: "Plusieurs collections NFT (Dip Duck Genesis, Dip Duck Cards avec vote pour des fondations) sans ordre fixé, plus de langues et de groupes, des produits canard.",
   rmMore: "Voir le plan complet",
   rmPageTitle: "Le plan de l'étang — Dip Duck",
   rmBack: "Retour à Dip Duck",
@@ -2089,7 +2089,7 @@ Object.assign(I18N.es, {
   rm1Title: "Lanzamiento", rm1Text: "Lanzamiento justo, liquidez bloqueada para siempre, anti-bot de 24 h, juego y creador de memes en línea.",
   rm2Title: "Comunidad", rm2Text: "Concursos de memes mensuales, stickers de Telegram y la alerta del pato en cada caída.",
   rm3Title: "Juego y transparencia", rm3Text: "Atrapa la caída dentro de Telegram con temporadas clasificatorias, y un informe mensual público de los Safes.",
-  rm4Title: "Un estanque más grande", rm4Text: "Dip Duck Cards con votos para fundaciones, más idiomas y grupos, productos del pato.",
+  rm4Title: "Un estanque más grande", rm4Text: "Varias colecciones NFT (Dip Duck Genesis, Dip Duck Cards con votos para fundaciones) sin orden fijo, más idiomas y grupos, productos del pato.",
   rmMore: "Ver el plan completo",
   rmPageTitle: "El plan del estanque — Dip Duck",
   rmBack: "Volver a Dip Duck",
@@ -2108,7 +2108,7 @@ Object.assign(I18N.zh, {
   rm1Title: "上线", rm1Text: "公平上线，流动性永久锁定，24 小时防机器人，游戏和表情包生成器已上线。",
   rm2Title: "社区", rm2Text: "每月表情包比赛、Telegram 贴纸，以及每次大跌时的鸭子警报。",
   rm3Title: "游戏与透明", rm3Text: "在 Telegram 里玩「抓住下跌」并设排名赛季，每月公开 Safe 报告。",
-  rm4Title: "更大的池塘", rm4Text: "Dip Duck Cards 与慈善投票、更多语言和社群、鸭子周边。",
+  rm4Title: "更大的池塘", rm4Text: "多个 NFT 系列（Dip Duck Genesis、带慈善投票的 Dip Duck Cards），推出顺序不固定；更多语言和社群；鸭子周边。",
   rmMore: "查看完整计划",
   rmPageTitle: "池塘计划 — Dip Duck",
   rmBack: "返回 Dip Duck",
