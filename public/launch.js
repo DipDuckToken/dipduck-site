@@ -164,11 +164,20 @@
       uintAt(info.token, TOKEN_SEL.balanceOf + addressWord(info.pool)),
     ]);
     const balance = account ? await uintAt(info.token, TOKEN_SEL.balanceOf + addressWord(account)) : undefined;
-    state = { sqrtPrice: words(slot0)[0], wethInPool, limit, balance, tokensInPool };
+    // Prix réel d'achat : ce que donne 0,0001 ETH, frais compris (QuoterV2). Plus fiable que slot0 :
+    // quand le prix sort de la plage de liquidité (ex. après une vente), slot0 part à une valeur extrême.
+    let quotePrice = NaN;
+    try {
+      const probe = 10n ** 14n;
+      const out = await quote(info.weth, info.token, probe);
+      if (out > 0n) quotePrice = Number(probe) / Number(out);
+    } catch { /* avant l'ouverture : on garde slot0 */ }
+    state = { sqrtPrice: words(slot0)[0], wethInPool, limit, balance, tokensInPool, quotePrice };
   }
 
-  // Prix d'un token en ETH, depuis slot0 (même nombre de décimales des deux côtés).
+  // Prix d'un token en ETH : prix d'achat réel (QuoterV2), sinon slot0 (même nombre de décimales des deux côtés).
   function priceEth() {
+    if (Number.isFinite(state.quotePrice) && state.quotePrice > 0) return state.quotePrice;
     const ratio = Number(state.sqrtPrice) / 2 ** 96;
     const p = ratio * ratio; // token1 par token0
     return info.tokenIs0 ? p : 1 / p;

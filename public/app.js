@@ -173,21 +173,24 @@ async function loadEthUsd() {
 }
 window.addEventListener("dipduck:onchain", (event) => {
   onchain = event.detail;
-  if (!market) renderStats();
+  renderStats();
 });
 
 function renderStats() {
   const note = document.getElementById("stats-note");
-  if (!market && onchain) {
+  // Chiffres lus sur la chaîne en priorité : DexScreener suit le prix « instantané » du pool, qui
+  // part à une valeur extrême quand le prix sort de la plage de liquidité. On ne garde de lui que le volume.
+  if (onchain) {
     const eth = (value, compact) => {
       if (ethUsd) return money(value * ethUsd, compact);
       const locale = currentLang === "zh" ? "zh-CN" : currentLang;
       return `${new Intl.NumberFormat(locale, compact ? { maximumSignificantDigits: 3 } : { maximumSignificantDigits: 4 }).format(value)} ETH`;
     };
-    document.getElementById("s-price").textContent = eth(onchain.priceEth, false);
+    document.getElementById("s-price").textContent = eth(onchain.priceEth * 1e6, false); // prix pour 1 M de tokens : lisible
     document.getElementById("s-mcap").textContent = eth(onchain.mcapEth, true);
     document.getElementById("s-liq").textContent = eth(onchain.liquidityEth, true);
-    document.getElementById("s-vol").textContent = onchain.feedKnown ? eth(onchain.vol24Eth, true) : "—";
+    document.getElementById("s-vol").textContent = market?.volume?.h24 !== undefined ? money(market.volume.h24, true)
+      : onchain.feedKnown ? eth(onchain.vol24Eth, true) : "—";
     note.textContent = t("statsChain");
     return;
   }
@@ -195,7 +198,7 @@ function renderStats() {
     note.textContent = t("statsSoon");
     return;
   }
-  document.getElementById("s-price").textContent = money(Number(market.priceUsd), false);
+  document.getElementById("s-price").textContent = money(Number(market.priceUsd) * 1e6, false); // prix pour 1 M de tokens
   document.getElementById("s-mcap").textContent = money(market.marketCap ?? market.fdv, true);
   document.getElementById("s-liq").textContent = money(market.liquidity?.usd, true);
   document.getElementById("s-vol").textContent = money(market.volume?.h24, true);
