@@ -1,0 +1,29 @@
+{
+  "id": "dipduckholidays",
+  "title": {
+    "en": "#DipDuckHolidays meme contest",
+    "fr": "Concours de mèmes #DipDuckHolidays",
+    "es": "Concurso de memes #DipDuckHolidays",
+    "zh": "#DipDuckHolidays 迷因比赛"
+  },
+  "prize": {
+    "en": "A custom Dip Duck portrait + a reserved Dip Duck Genesis duck when the collection launches (no token prize)",
+    "fr": "Un portrait unique de Dip Duck + un canard Dip Duck Genesis réservé quand la collection sortira (aucun prix en tokens)",
+    "es": "Un retrato único de Dip Duck + un pato Dip Duck Genesis reservado cuando salga la colección (sin premio en tokens)",
+    "zh": "一幅专属 Dip Duck 肖像 + 系列推出时预留的一只 Dip Duck Genesis 鸭子（不发代币奖励）"
+  },
+  "theme": {
+    "en": "Show Dip Duck staying calm through holiday chaos. He must wear a red scarf. One entry per account, an image you made yourself; no videos or movie/game clips.",
+    "fr": "Montrer Dip Duck qui reste calme pendant le chaos des fêtes. Il doit porter une écharpe rouge. Une participation par compte, une image faite par toi ; pas de vidéos ni d'extraits de films ou de jeux.",
+    "es": "Muestra a Dip Duck manteniendo la calma en el caos de las fiestas. Debe llevar una bufanda roja. Una participación por cuenta, una imagen hecha por ti; sin vídeos ni clips de películas o juegos.",
+    "zh": "展示 Dip Duck 在节日混乱中保持冷静。它必须戴一条红围巾。每个账号限一次参赛，必须是你自己制作的图片；不接受视频或电影、游戏片段。"
+  },
+  "opens": "2026-12-07T15:00:00Z",
+  "closes": "2026-12-21T04:59:00Z",
+  "contestPost": "https://x.com/DipDuckToken/status/2129954097239674988",
+  "winners": 3,
+  "drawAt": "2026-12-23T00:00:00Z",
+  "participantsFinal": false,
+  "participants": [],
+  "results": []
+}
