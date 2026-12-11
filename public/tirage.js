@@ -55,7 +55,7 @@ const T = {
     how3: "Winner 1: the block hash, read as a number, is divided by the number of participants. The remainder is the winner's number.",
     how4: "That winner is removed and the others are renumbered. Winner 2 uses the next block, winner 3 the block after that, and so on.",
     how5: "Anyone can redo it: open the block on Blockscout, copy its hash, and type BigInt(\"0x…hash\") % 7n in any browser console (7 = number of participants left).",
-    drawNote: "Contests are just for fun: no purchase needed, prizes are sent publicly from the community Safe. Winners are only contacted publicly on X, never by DM."
+    drawNote: "Contests are just for fun: no purchase needed, and each contest lists its own prize. Winners are only contacted publicly on X, never by DM."
   },
   fr: {
     pageTitle: "Tirages au sort — Dip Duck",
@@ -98,7 +98,7 @@ const T = {
     how3: "Gagnant 1 : l'empreinte du bloc, lue comme un nombre, est divisée par le nombre de participants. Le reste de la division est le numéro du gagnant.",
     how4: "Ce gagnant est retiré et les autres sont renumérotés. Le gagnant 2 utilise le bloc suivant, le gagnant 3 le bloc d'après, et ainsi de suite.",
     how5: "N'importe qui peut refaire le calcul : ouvrir le bloc sur Blockscout, copier son empreinte, puis taper BigInt(\"0x…empreinte\") % 7n dans la console d'un navigateur (7 = nombre de participants restants).",
-    drawNote: "Les concours sont juste pour le plaisir : aucun achat requis, les prix sont envoyés publiquement depuis le Safe de la communauté. Les gagnants sont contactés uniquement en public sur X, jamais en message privé."
+    drawNote: "Les concours sont juste pour le plaisir : aucun achat requis, et chaque concours indique son propre prix. Les gagnants sont contactés uniquement en public sur X, jamais en message privé."
   },
   es: {
     pageTitle: "Sorteos — Dip Duck",
@@ -141,7 +141,7 @@ const T = {
     how3: "Ganador 1: el hash del bloque, leído como número, se divide entre el número de participantes. El resto es el número del ganador.",
     how4: "Ese ganador se retira y los demás se renumeran. El ganador 2 usa el bloque siguiente, el ganador 3 el siguiente, y así sucesivamente.",
     how5: "Cualquiera puede repetirlo: abre el bloque en Blockscout, copia su hash y escribe BigInt(\"0x…hash\") % 7n en la consola de un navegador (7 = participantes restantes).",
-    drawNote: "Los concursos son solo por diversión: sin compra, los premios se envían públicamente desde el Safe de la comunidad. Los ganadores solo son contactados en público en X, nunca por mensaje privado."
+    drawNote: "Los concursos son solo por diversión: sin compra, y cada concurso indica su propio premio. Los ganadores solo son contactados en público en X, nunca por mensaje privado."
   },
   zh: {
     pageTitle: "抽奖 — Dip Duck",
@@ -184,7 +184,7 @@ const T = {
     how3: "第 1 位获奖者：把区块哈希当作数字，除以参与人数，余数就是获奖者编号。",
     how4: "移除该获奖者后重新编号。第 2 位使用下一个区块，第 3 位再用下一个，依此类推。",
     how5: "任何人都可以复算：在 Blockscout 打开区块，复制哈希，然后在浏览器控制台输入 BigInt(\"0x…哈希\") % 7n（7 = 剩余人数）。",
-    drawNote: "比赛纯属娱乐：无需购买，奖品从社区 Safe 公开发放。获奖者只会在 X 上被公开联系，绝不会私信。"
+    drawNote: "比赛纯属娱乐：无需购买，每个比赛都会注明各自的奖品。获奖者只会在 X 上被公开联系，绝不会私信。"
   }
 };
 
