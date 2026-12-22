@@ -23,7 +23,9 @@
   "contestPost": "https://x.com/DipDuckToken/status/2129954097239674988",
   "winners": 3,
   "drawAt": "2026-12-23T00:00:00Z",
-  "participantsFinal": false,
-  "participants": [],
+  "participantsFinal": true,
+  "participants": [
+    { "handle": "blizzstor", "entry": "https://x.com/blizzstor/status/2134719920646553718" }
+  ],
   "results": []
 }
