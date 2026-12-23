@@ -27,5 +27,7 @@
   "participants": [
     { "handle": "blizzstor", "entry": "https://x.com/blizzstor/status/2134719920646553718" }
   ],
-  "results": []
+  "results": [
+    { "handle": "blizzstor" }
+  ]
 }
